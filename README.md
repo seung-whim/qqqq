@@ -13,3 +13,4 @@ npm start
 
 - `src/index.js` contains the sample app logic.
 - `test/index.test.js` verifies the exported behavior with Node's built-in test runner.
+- `package.json` defines the `start` and `test` scripts and requires Node.js 20+.

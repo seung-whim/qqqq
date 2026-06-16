@@ -1,0 +1,14 @@
+{
+  "name": "whim-onboarding-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter project for Whim sandbox onboarding repositories.",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
